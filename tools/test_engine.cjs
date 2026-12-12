@@ -135,6 +135,12 @@ for (const entry of context.GA_DATA.tasks) {
             assert.match(get('message').textContent,/Pumpenaufbau/);
             click('pump:'+actions[index]);
         }
+        if (entry.code==='6.3.5') {
+            const zones = ['eyes','ears','mouth','torso','hands','zip','boots'];
+            click('ppe-zone:'+zones[(index+1)%zones.length]);click('step:'+index);
+            assert.match(get('message').textContent,/passende Stelle/);
+            click('ppe-zone:'+zones[index]);
+        }
         if (entry.code==='6.3.4') {
             const actions = [['ppe'],['flange','disc','guard'],['power'],['stance','speed','cut'],['off','stop','rest']][index];
             if (index===3 || index===4) {

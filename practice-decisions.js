@@ -10,7 +10,6 @@ window.practiceDecisions = {
     '4.4':[0,'Fußende am Widerlager positionieren','Kopfende am Widerlager positionieren','Fußende positioniert'],
     '6.1.5':[0,'Kammnägel bereitstellen','Glatte Nägel auswählen','Kammnägel bereit'],
     '6.2.3':[1,'Scheibe für Steinzeug wählen','Scheibe für Metall wählen','Steintrennscheibe gewählt'],
-    '6.3.5':[5,'Jacke bis oben schließen','Jacke offen lassen','Jacke geschlossen'],
     '6.3.6':[1,'Brennbares Material entfernen','Material im Arbeitsbereich belassen','Arbeitsbereich geräumt'],
     '7.1':[1,'Last unterbauen','Last frei angehoben lassen','Unterbau gesetzt'],
     '7.2':[0,'Last gegen Verschieben sichern','Last ungesichert anheben','Last gegen Verschieben gesichert'],

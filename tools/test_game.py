@@ -57,6 +57,9 @@ def play_modern(page, entry):
             page.locator('[data-command="angle:apply"]').click()
             continue
         page.locator(f'[data-item="item:{entry["items"].index(item)}"]').click()
+        if entry['code']=='6.3.5':
+            zone = ['eyes','ears','mouth','torso','hands','zip','boots'][number]
+            page.locator(f'[data-command="ppe-zone:{zone}"]').click()
         if entry['code']=='6.3.4':
             for key in [['ppe'],['flange','disc','guard'],['power'],['stance','speed','cut'],['off','stop','rest']][number]:
                 page.locator(f'[data-command="pipe:{key}"]').click()

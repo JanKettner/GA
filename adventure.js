@@ -131,6 +131,12 @@ const GA = (() => {
     const grinderSequence = [['ppe'],['flange','disc','guard'],['power'],['stance','speed','cut'],['off','stop','rest']];
     const sawSequence = () => grinder() ? grinderSequence : poweredSaw() ? poweredSequence : pipeSequence;
     const pipeSequence = [['orient','tension'],['pads','clamp'],['near','stroke','stroke','stroke','check']];
+    const grinderPpe = () => current().code === '6.3.5';
+    let ppeTarget = '';
+    const ppeZones = [
+        ['eyes','Augen'],['ears','Ohren'],['mouth','Mund und Nase'],['torso','Oberkörper'],
+        ['hands','Hände'],['zip','Jackenverschluss'],['boots','Hosenbeine über den Stiefeln']
+    ];
     let dialogue = false;
     const knotPractice = () => current().code === '3.1';
     let knotChoice = '';
@@ -271,6 +277,7 @@ const GA = (() => {
         jointPlates.clear();
         metalWork = 0;
         pipeProgress = 0;
+        ppeTarget = '';
         pumpPrepared = false;
         hammerPpe = hammerBit = hammerPlaced = hammerResult = false;
         hammerSetting = '';
@@ -393,6 +400,22 @@ const GA = (() => {
             scene += '<rect x="260" y="94" width="134" height="76" rx="3" fill="#16293a" stroke="#ad9374"/>'
                 + (step ? '<path d="M288 128H371" stroke="#a06c40" stroke-width="20" stroke-linecap="round"/>' : '')
                 + paths;
+        }
+        if (grinderPpe()) {
+            const overlays = [
+                '<path d="M321 119h18" stroke="#90d5e6" stroke-width="4"/>',
+                '<path d="M318 119v8m24-8v8" stroke="#e1ae47" stroke-width="4"/>',
+                '<path d="M324 127h12v6h-12z" fill="#d7ddc7"/>',
+                '<path d="M320 137h20v19h-20z" fill="#a77449"/>',
+                '<path d="M311 148h6v7h-6zm32 0h6v7h-6z" fill="#a77449"/>',
+                '<path d="M330 134v17" stroke="#f4dc9e" stroke-width="2"/>',
+                '<path d="M322 158v7m16-7v7" stroke="#4787a4" stroke-width="5"/>'
+            ];
+            scene += '<rect x="260" y="95" width="145" height="82" fill="#16293a" stroke="#ad9374"/>'
+                + '<path d="M317 115q13-19 26 0z" fill="#efcf4c"/>'
+                + '<circle cx="330" cy="122" r="10" fill="#cfaa7b"/>'
+                + '<path d="M319 133h22v24h-22zM322 156v11m16-11v11m-20-32-4 16m28-16 4 16" stroke="#4787a4" fill="#4787a4" stroke-width="5"/>'
+                + overlays.slice(0,step).join('');
         }
         if (grinder()) {
             const mounted = step>=2 || (step===1 && pipeProgress>=2);
@@ -906,6 +929,12 @@ const GA = (() => {
                 ${(grinder() ? grinderActions : poweredSaw() ? poweredActions : pipeActions)[step].map(([id,label]) => `<button data-command="pipe:${id}">${label}</button>`).join('')}
                 <button data-command="step:${step}">Bestätigen</button></div></section>`;
         }
+        if (grinderPpe() && next() && !finished) {
+            commands = `<section><h2>${escape(next()[1])}</h2><div class="action-grid">
+                ${ppeZones.map(([id,label]) => `<button data-command="ppe-zone:${id}"
+                    aria-pressed="${ppeTarget===id}">${label}</button>`).join('')}
+                <button data-command="step:${step}">Ausrüstung anlegen oder richten</button></div></section>`;
+        }
         $('controls').hidden = false;
         $('controls').innerHTML = `<section><h2>${entry.mode === 'name' ? 'Bezeichnungen' : 'Material'}</h2><div class="supply-grid">${itemButtons(entry)}</div></section>${dialogue ? `<section><h2>Gespräch am Knotenbrett</h2><div class="action-grid">
             <button data-command="dialogue:board">Wofür ist das Brett?</button>
@@ -1046,6 +1075,13 @@ const GA = (() => {
         }
         if (id === 'practice-hof') {
             enter('Hof');
+            return true;
+        }
+        if (id.startsWith('ppe-zone:')) {
+            if (room !== 'Station' || finished || !grinderPpe() || !next() || stationVerb !== 'use') return true;
+            const target = id.slice(9);
+            if (ppeZones.some(([zone]) => zone === target)) ppeTarget = target;
+            renderPractice();
             return true;
         }
         if (id.startsWith('pipe:')) {
@@ -1294,6 +1330,12 @@ const GA = (() => {
             if (needsAngle()) return true;
             if (!chosen) say('Wähle zuerst einen Gegenstand.');
             else if (index !== step || chosen !== next()[0]) respond(false);
+            else if (grinderPpe()) {
+                const fits = ppeTarget === ppeZones[step][0];
+                if (fits) ppeTarget = '';
+                respond(fits);
+                if (!fits && !exam()) say('Wähle die passende Stelle an der Schutzausstattung.');
+            }
             else if (metalPipe()) {
                 const complete = pipeProgress === sawSequence()[step].length;
                 if (complete) pipeProgress = 0;
