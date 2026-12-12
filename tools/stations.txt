@@ -1,0 +1,56 @@
+3.1|Arbeitsleine>Leinenenden auslegen;Arbeitsleine>Leinen mit Doppelstich verbinden;Arbeitsleine>Leinenführung kontrollieren
+3.2|Arbeitsleine>Leine drallfrei aufnehmen;Arbeitsleine>Leinenbund umwickeln;Arbeitsleine>Freies Ende prüfen
+3.3|Rundholz>Hölzer auf der Arbeitsunterlage kreuzen;Arbeitsleine>Mastwurf ansetzen und sichern;Arbeitsleine>Wechselschläge binden;Arbeitsleine>Bund festziehen
+3.4|Rundholz>Holz ablegen;Arbeitsleine>Mastwurf am Holz binden;Arbeitsleine>Mit Halbschlag sichern
+3.5|Rundholz>Holz ablegen;Arbeitsleine>Ankerstich am Holz binden;Arbeitsleine>Mit Halbschlag sichern
+3.6|Rundholz>Drei Stämme ausrichten;Arbeitsleine>Dreibockbund ansetzen;Arbeitsleine>Achterschläge legen;Arbeitsleine>Bund abschließen
+3.7|Kantholz>Hölzer zur Verbindung auflegen;Arbeitsleine>Bockschnürbund in Lastrichtung beurteilen;Arbeitsleine>Bund festziehen
+3.8|Einsatzhandschuhe>Hände schützen;Anschlagkette>Hakensicherung prüfen;Anschlagkette>Baumstamm anschlagen
+3.9|Einsatzhandschuhe>Hände schützen;Anschlagkette>Kettenenden drallfrei auslegen;Schäkel>Enden verbinden;Bindedraht>Bolzen sichern
+4.1|Steckleiterteil A>Unterteil vorbereiten;Steckleiterteil B>Leiterteile verbinden;Steckleiterteil B>Zugprobe durchführen
+4.2|Steckleiterteil B>Leiter über die Sprosse aufrichten;Steckleiterteil B>Anstellwinkel kontrollieren
+4.3|Steckleiterteil B>Leiter auf den Holm legen;Steckleiterteil B>Über den Holm aufrichten;Steckleiterteil B>Anstellwinkel kontrollieren
+4.4|Widerlager>Fußende am Widerlager positionieren;Steckleiterteil B>Leiter aufrichten;Steckleiterteil B>Anstellwinkel kontrollieren
+4.5|Kantholz>Widerlager ausrichten;Bauklammer>Verbindungen ansetzen;Fäustel>Widerlager befestigen
+4.6|Rundholz>Querriegel positionieren;Arbeitsleine>Leiterfuß am Querriegel sichern;Arbeitsleine>Spannung auf beiden Seiten prüfen
+4.7|Rundholz>Querriegel an der Leiter vorbereiten;Arbeitsleine>Leiterkopf am Querriegel sichern
+4.8|Steckleiterteil B>Anstellwinkel prüfen;Stationshelfer>Sicherung einteilen;Steckleiterteil B>An den Sprossen aufsteigen
+5.1|
+5.2|
+6.1.1|Bügelsäge;Fuchsschwanz;Stichsäge;Lochbeitel;Handbeil;Holzaxt;Kistenbeitel;Zugmesser
+6.1.2|Zugmesser;Lochbeitel;Schreinerklüpfel;Halbrundraspel;Bohrsäge;Stangen-Schlangenbohrer;Latthammer;Fuchsschwanz;Schlegel
+6.1.3|Gliedermaßstab;Zimmermannswinkel;Bandmaß;Stellwinkel;Wasserwaage
+6.1.4|Einsatzhandschuhe>Hände schützen;Schraubzwinge>Führungsholz am Werkstück fixieren;Bügelsäge>Kantholz ablängen;Zimmermannswinkel>Schnitt kontrollieren
+6.1.5|Kammnagel>Passende Nägel bereitstellen;Lochblechwinkel>Verbindung ausrichten;Latthammer>Holzverbindung befestigen
+6.1.6|Zimmermannsbleistift>Bohrpunkte anreißen;Bohrmaschine>Löcher bohren;Gewindestange>Kanthölzer verbinden;Unterlegscheibe>Auflagen einsetzen;Schraubenschlüssel>Muttern anziehen
+6.2.1|Schutzbrille>Schutzausstattung anlegen;Steinbohrer>Bohrer einsetzen;Bohr- und Aufbrechhammer>Bohrmodus wählen;Bohr- und Aufbrechhammer>Übungsblock bohren
+6.2.2|Schutzbrille>Schutzausstattung anlegen;Spitzmeißel>Meißel einsetzen;Bohr- und Aufbrechhammer>Schlagmodus wählen;Bohr- und Aufbrechhammer>Übungsblock meißeln
+6.2.3|Lederschürze>Schutzausstattung anlegen;Steintrennscheibe>Scheibe für Steinzeug auswählen;Trennschleifer (Benzin)>Gerät vorbereiten;Trennschleifer (Benzin)>Rohr trennen;Trennschleifer (Benzin)>Gerät außer Betrieb nehmen
+6.3.1|Parallelschraubstock>Gewindestange einspannen;Gliedermaßstab>Schnittmaß prüfen;Metallbügelsäge>Stange ablängen;Flachstumpffeile>Schnitt entgraten;Sechskantmutter>Gewinde prüfen
+6.3.2|Sägeblatt>Metallbügelsäge montieren;Schutzbacken>Rohr einspannen;Metallbügelsäge>Rohr absägen
+6.3.3|Gehörschutz>Schutzausstattung anlegen;Metallsägeblatt>Sägeblatt einsetzen;Schraubstock>Rohr spannen;Säbelsäge>Rohr ablängen
+6.3.4|Lederschürze>Schutzausstattung anlegen;Stahltrennscheibe>Scheibe für Metall montieren;Stromanschluss>Gerät anschließen;Trennschleifer (Elektro)>Metallrohr durchtrennen;Trennschleifer (Elektro)>Stillstand abwarten
+6.3.5|Schutzbrille>Augen schützen;Gehörschutz>Gehör schützen;Staubschutzmaske>Atemschutz anlegen;Lederschürze>Schürze anlegen;Lederhandschuhe>Hände schützen;Einsatzjacke>Jacke schließen;Einsatzhose>Hose über Stiefel führen
+6.3.6|Stationshelfer>Gefahrenbereich räumen;Brennbares Material>Brennbare Stoffe entfernen;Löschmittel>Löschmittel bereitstellen
+7.1|Brechstange>Last einseitig anheben;Unterlegholz>Last unterbauen;Brechstange>Last auf der Unterlage absetzen
+7.2|Keil>Last gegen Verschieben sichern;Zahnstangenwinde>Anhebeklaue ausrichten;Zahnstangenwinde>Last anheben;Unterlegholz>Last unterbauen
+7.3|Höchstdruckschlauch>Schlauch prüfen und auslegen;Kupplung>Kupplungen kontrollieren;Fußplatte>Fußplatte einsetzen;Kopfstück>Kopfstück wählen
+7.4|Keil>Last gegen Verschieben sichern;Hebe-/Pressgerät>Pressenkörper ansetzen;Hebe-/Pressgerät>Schnellstopp benennen;Hebe-/Pressgerät>Last anheben;Unterlegholz>Last sichern;Hebe-/Pressgerät>Last ablassen
+7.5|Einsatzhandschuhe>Hände schützen;Anschlagmittel>Festpunkt auswählen;Zuggerät>Zuggerät anschlagen;Drahtzugseil>Seil einführen;Hebelrohr>Hebelrohr montieren;Zuggerät>Last im direkten Zug bewegen
+7.6|Zuggerät>Seil entspannen;Anschlagmittel>Verankerungen lösen;Drahtzugseil>Seil entnehmen;Seiltrommel>Seil aufwickeln
+7.7|Visier>Gesichtsschutz anlegen;Druckminderer>Druckversorgung vorbereiten;Höchstdruckschlauch>Leitungen und Kupplungen prüfen;Hebekissen>Zwei Hebekissen anschließen
+7.8|Visier>Gesichtsschutz anlegen;Gummimatte>Hebekissen vor Kanten schützen;Hebekissen>Hebekissen vor dem Heben positionieren;Hebekissen>Last langsam anheben;Unterlegholz>Last unterbauen;Hebekissen>Last langsam ablassen
+8.1|Sandschaufel>Sandsack füllen;Drillapparat>Sandsack verschließen;Sandsack (gefüllt)>Sandsack in den Verbund legen
+8.2|Arbeitsleine>Pumpe an der Arbeitsleine sichern;Druckschlauch>Pumpe und Schlauch verbinden;Strahlrohr>Strahlrohr ankuppeln;Stationshelfer>Strahlrohr sichern lassen;Arbeitsleine>Pumpe ablassen;Stromanschluss>Pumpbetrieb freigeben
+8.3|Arbeitsleine>Pumpe an der Arbeitsleine sichern;Druckschlauch>Pumpe und Schlauch verbinden;Schlauchbrücke>Schlauchende zum freien Auslauf festlegen;Arbeitsleine>Pumpe ablassen;Stromanschluss>Pumpbetrieb freigeben
+8.4|Warnweste>Sicherungsposten ausstatten;Verkehrsleitkegel>Querung sichern;Druckschlauch>Schlauch auslegen;Schlauchbrücke>Querung schützen
+8.5|THW-Rettungsweste>Weste auf Beschädigung prüfen;Aufblasvorrichtung>Aufblasvorrichtung kontrollieren;THW-Rettungsweste>Rettungsweste anlegen und schließen;Auslöseleine>Handauslöseleine nach außen führen
+9.1|Warnweste>Warnweste anlegen;Warnschild>Warnschilder positionieren;Verkehrsleitkegel>Gefahrenbereich markieren;Warnblitzleuchte>Warnbeleuchtung ergänzen;Stationshelfer>Sicherung melden
+9.2|Schadenfoto>Schadenstelle ansehen;Ansprechpartnertafel>Direkten Vorgesetzten auswählen;Stationshelfer>Zug in Gebäude. Gebäude beschädigt. Einsturzgefahr und Verletzte möglich.
+10.1|Decke>Trage vorbereiten;Arbeitsleine>Arbeitsleinen verbinden;Krankentrage>Gurte schließen;Arbeitsleine>Übungspuppe für Transport sichern
+10.2|Kohlendioxidlöscher>Elektroanlage;Wasser>Holz;Löschsand>Metallspäne;ABC-Löschpulver>Kraftstoff
+10.3|Helmvisier>Schutzausstattung anlegen;Unterlegholz>Gerätesatz aufstellen;Hydraulischer Rettungssatz>Umschaltventil vorbereiten;Höchstdruckschlauch>Leitungen auslegen und kuppeln
+10.4|Helmvisier>Gesicht schützen;Lederhandschuhe>Hände schützen;Einsatzjacke>Jacke vollständig schließen
+10.5|Helmvisier>Schutzausstattung anlegen;Stationshelfer>Bedienposten einteilen;Schraubstock>Rohr fixieren;Hydraulischer Rettungssatz>Gerät freigeben;Hydraulische Schere>Rohr kürzen
+10.6|Helmvisier>Schutzausstattung anlegen;Stationshelfer>Bedienposten einteilen;Hydraulischer Rettungssatz>Gerät freigeben;Hydraulischer Spreizer>Stäbe spreizen und Gerät ablegen
+10.7|Einsatzjacke>Taschen leeren;Auffanggurt>Gurt und Riemen prüfen;Auffanggurt>Gurt an der Rückenöse aufnehmen;Stationshelfer>Gurt mit Unterstützung anlegen;Auffanggurt>Beinriemen schließen;Auffanggurt>Brustgurt schließen;Auffanggurt>Hüftgurt schließen;Stationshelfer>Partnerkontrolle einholen;Stationshelfer>Sitzprobe durchführen

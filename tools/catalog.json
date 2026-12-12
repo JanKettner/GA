@@ -1,0 +1,653 @@
+[
+  {
+    "code": "3.1",
+    "title": "Verbinden zweier Leinen mit dem Doppelstich",
+    "page": 4,
+    "material": [
+      "2 Arbeitsleinen"
+    ]
+  },
+  {
+    "code": "3.2",
+    "title": "Aufschießen einer Arbeitsleine",
+    "page": 5,
+    "material": [
+      "1 Arbeitsleine (kurz)"
+    ]
+  },
+  {
+    "code": "3.3",
+    "title": "Verbinden zweier Rundhölzern mit einem Kreuzbund (Beginn mit Mastwurf)",
+    "page": 6,
+    "material": [
+      "1 Arbeitsleine",
+      "2 Böcke o. ä. als Arbeitsunterlage",
+      "2 Rundhölzer ca. 10 - 12 cm Ø, 1 m lang"
+    ]
+  },
+  {
+    "code": "3.4",
+    "title": "Binden eines Mastwurfs an einem Rundholz",
+    "page": 7,
+    "material": [
+      "1 Arbeitsleine (kurz oder lang)",
+      "1 Rundholz ca. 10 - 12 cm Ø, ca. 1 m lang",
+      "2 Böcke o. ä. als Arbeitsunterlage"
+    ]
+  },
+  {
+    "code": "3.5",
+    "title": "Binden eines einfachen Ankerstichs an einem Rundholz mit einer Arbeitsleine; die Leine ist mit einem halben Schlag zu sichern",
+    "page": 8,
+    "material": [
+      "1 Arbeitsleine (kurz)",
+      "1 Rundholz ca. 10 - 12 cm Ø, ca. 1 m lang",
+      "2 Böcke o. ä. als Arbeitsunterlage"
+    ]
+  },
+  {
+    "code": "3.6",
+    "title": "Binden eines Dreibockbunds",
+    "page": 9,
+    "material": [
+      "3 Arbeitsleinen (1 lang, 2 kurz)",
+      "3 Rundhölzer 10-12 cm Ø, ca. 3 m lang",
+      "4 Kanthölzer 8 x 8 cm, ca. 0,30 m lang",
+      "2 Böcke o. ä. als Arbeitsunterlage",
+      "4 Bauklammern",
+      "1 Fäustel"
+    ]
+  },
+  {
+    "code": "3.7",
+    "title": "Herstellen eines Bockschnürbunds mit einer Arbeitsleine (kurz)",
+    "page": 10,
+    "material": [
+      "1 Arbeitsleine (kurz)",
+      "1 Kantholz (ca. 10 x 10cm, 1 m)",
+      "1 Rundholz (ca. 10 – 12 cm Ø)",
+      "2 Böcke o. ä. als Arbeitshilfe"
+    ]
+  },
+  {
+    "code": "3.8",
+    "title": "Anschlagen einer Anschlagkette an einen liegenden Baum, um ihn wegzuziehen",
+    "page": 11,
+    "material": [
+      "1 Anschlagkette",
+      "1 Rundholz als Unterlage",
+      "1 Rundholz min. 30 cm Ø, ca. 2 m lang (oder Baumstamm gleicher Stärke)",
+      "Bindedraht, 1 mm",
+      "1 Kombinationszange"
+    ]
+  },
+  {
+    "code": "3.9",
+    "title": "Verbinden zweier Kettenenden mit einem Schäkel",
+    "page": 12,
+    "material": [
+      "1 Anschlagkette",
+      "1 Schäkel",
+      "1 Bindedraht (Ø 1 mm, ausreichender Länge)",
+      "1 Kombinationszange"
+    ]
+  },
+  {
+    "code": "4.1",
+    "title": "Zusammenstecken zweier Steckleiterteile",
+    "page": 14,
+    "material": [
+      "1 Steckleiterteil A oder Steckleiterteil B mit Z-Teil",
+      "1 Steckleiterteil B"
+    ]
+  },
+  {
+    "code": "4.2",
+    "title": "Aufrichten einer Steckleiter, bestehend aus zwei Steckleiterteilen – über Sprosse",
+    "page": 15,
+    "material": [
+      "1 Steckleiterteil A oder Steckleiterteil B mit Z-Teil",
+      "1 Steckleiterteil B"
+    ]
+  },
+  {
+    "code": "4.3",
+    "title": "Aufrichten einer Steckleiter, bestehend aus zwei Steckleiterteilen – über Holm",
+    "page": 16,
+    "material": [
+      "1 Steckleiterteil A oder Steckleiterteil B mit Z-Teil",
+      "1 Steckleiterteil B"
+    ]
+  },
+  {
+    "code": "4.4",
+    "title": "Aufrichten einer Steckleiter, bestehend aus zwei Steckleiterteilen – über Widerlager",
+    "page": 17,
+    "material": [
+      "1 Widerlager (Hier kann das Widerlager aus der Aufgabe 4.5 verwendet werden.)"
+    ]
+  },
+  {
+    "code": "4.5",
+    "title": "Herstellen eines Widerlagers (Kanthölzer) zum Aufrichten einer Steckleiter",
+    "page": 18,
+    "material": [
+      "1 Fäustel",
+      "3 Vierkanthölzer (1,50 m lang; 0,12 m x 0,12 m breit)",
+      "2 Bauklammern"
+    ]
+  },
+  {
+    "code": "4.6",
+    "title": "Herstellen einer Fußpunktsicherung mit Querriegel und Arbeitsleine",
+    "page": 19,
+    "material": [
+      "1 Steckleiterteil A oder Steckleiterteil B mit Z-Teil",
+      "1 Steckleiterteil B",
+      "1 Rundholz (ca. 8 - 10 cm Ø und ca. 1 m lang)",
+      "1 Arbeitsleine (kurz)",
+      "1 Vorrichtung zur Befestigung des Querriegels"
+    ]
+  },
+  {
+    "code": "4.7",
+    "title": "Herstellen einer Kopfpunktsicherung mit Querriegel und Arbeitsleine",
+    "page": 20,
+    "material": [
+      "1 Steckleiterteil A oder Steckleiterteil B mit Z-Teil",
+      "1 Steckleiterteil B",
+      "1 Arbeitsleine (kurz)",
+      "1 Rundholz, ca. 5 cm Ø, 1 m lang",
+      "1 Arbeitsbock zum Auflegen der Leiter"
+    ]
+  },
+  {
+    "code": "4.8",
+    "title": "Besteigen einer Steckleiter – mit dynamischer Fußpunktsicherung",
+    "page": 21,
+    "material": [
+      "1 Steckleiterteil A oder Steckleiterteil B mit Z-Teil"
+    ]
+  },
+  {
+    "code": "5.1",
+    "title": "Aufbau einer mobilen Stromversorgung mit Beleuchtung",
+    "page": 23,
+    "material": [
+      "1 tragbaren Stromerzeuger",
+      "1 Leitungsroller 230 V",
+      "1 Flutlichtleuchte mit Gelenkstück",
+      "1 Teleskop-Dreibeinstativ mit Abspannmaterial",
+      "1 Hammer oder Fäustel",
+      "Absperrband (Flatterband)",
+      "Unterlagen für Steckverbindungen"
+    ]
+  },
+  {
+    "code": "5.2",
+    "title": "Inbetriebnahme eines tragbaren Stromerzeugers",
+    "page": 24,
+    "material": [
+      "1 tragbarer Stromerzeuger"
+    ]
+  },
+  {
+    "code": "6.1.1",
+    "title": "Zeigen von Werkzeugen für die Holzbearbeitung",
+    "page": 26,
+    "material": [
+      "Bügelsäge",
+      "Fuchsschwanz",
+      "Stichsäge",
+      "Lochbeitel",
+      "Handbeil",
+      "Holzaxt",
+      "Kistenbeitel",
+      "Zugmesser"
+    ]
+  },
+  {
+    "code": "6.1.2",
+    "title": "Benennen von Werkzeugen für die Holzbearbeitung",
+    "page": 27,
+    "material": [
+      "Zugmesser",
+      "Lochbeitel",
+      "Schreinerklüpfel",
+      "Halbrund-Raspel",
+      "Bohrsäge (Stichling)",
+      "Stangen-Schlangenbohrer",
+      "Latthammer",
+      "Fuchsschwanz",
+      "Schlegel"
+    ]
+  },
+  {
+    "code": "6.1.3",
+    "title": "Zeigen von Mess- und Anreißwerkzeugen für die Holzbearbeitung",
+    "page": 28,
+    "material": [
+      "Gliedermaßstab (Zollstock)",
+      "Zimmermannswinkel",
+      "Bandmaß",
+      "Stellwinkel (Schmiege)",
+      "Wasserwaage"
+    ]
+  },
+  {
+    "code": "6.1.4",
+    "title": "Rechtwinkliges Ablängen eines Kantholzes mit der Bügelsäge",
+    "page": 29,
+    "material": [
+      "1 Kantholz 8 - 12 cm, 2 m lang,",
+      "2 Arbeitsböcke (alternativ: Werkbank)",
+      "1 Bügelsäge",
+      "1 Führungsholz (Holzabschnitt)",
+      "Schraubzwingen/Bauklammern"
+    ]
+  },
+  {
+    "code": "6.1.5",
+    "title": "Herstellen einer rechtwinkligen Holzverbindung mittels Lochblech",
+    "page": 30,
+    "material": [
+      "winkel",
+      "2 Kanthölzer",
+      "2 Lochbleche",
+      "Nägel und Kamm- /Ankernägel",
+      "1 Latthammer"
+    ]
+  },
+  {
+    "code": "6.1.6",
+    "title": "Einfaches Kreuzen zweier Kanthölzer durch Verbinden mittels Gewindestange",
+    "page": 31,
+    "material": [
+      "2 Kanthölzer (10x10 cm, 1 m lang)",
+      "1 Gliedermaßstab",
+      "1 Zimmermannsbleistift",
+      "1 Bohrmaschine (elektrisch)",
+      "1 Stangen-Schlangenbohrer mit Holzgriff 14 mm 1 Holzbohrer 14 mm",
+      "1 Gewindestange M12 (280 mm lang)",
+      "2 Sechskantmuttern M12",
+      "2 Unterlegscheiben, quadratisch, mit 13 mm Bohrung",
+      "1 Latthammer",
+      "2 Schraubenschlüssel, 19 mm"
+    ]
+  },
+  {
+    "code": "6.2.1",
+    "title": "Inbetriebnahme des Bohr- und Aufbrechhammers und Bohren eines Lochs in senkrechter Richtung",
+    "page": 33,
+    "material": [
+      "1 Bohr- und Aufbrechhammer, inkl. Zubehör",
+      "1 Steinbohrer",
+      "1 Flachmeißel",
+      "1 Spitzmeißel",
+      "1 Schutzbrille/Visier",
+      "1 Staubschutzmaske",
+      "3 Gehörschütze (auch für Prüfer/in und Stationshelfer/in)",
+      "1 Stromanschluss 230 V",
+      "1 Übungsobjekt zum Bohren und Meißeln"
+    ]
+  },
+  {
+    "code": "6.2.2",
+    "title": "Inbetriebnahme des Bohr- und Aufbrechhammers und Arbeiten mit dem Spitzmeißel in senkrechter Richtung",
+    "page": 34,
+    "material": [
+      "1 Bohr- und Aufbrechhammer",
+      "1 Hartmetall-Wendelbohrer",
+      "1 Flachmeißel",
+      "1 Spitzmeißel",
+      "1 Schutzbrille/Visier",
+      "1 Staubschutzmaske",
+      "3 Gehörschütze (auch für Prüfer/in und Stationshelfer/in)",
+      "1 Stromanschluss 230 V",
+      "1 Übungsobjekt zum Bohren und Meißeln"
+    ]
+  },
+  {
+    "code": "6.2.3",
+    "title": "In- und Außerbetriebnahme eines Trennschleifers (mit Verbrennungsmotor) sowie Ablängen eines Ton-, Steinzeug- oder Betonrohres",
+    "page": 35,
+    "material": [
+      "1 Trennschleifer (Verbrennungsmotor), komplett mit Zubehör",
+      "- Trennscheibe Stahl",
+      "- Trennscheibe Stein",
+      "- Löschmittel",
+      "1 Lederschürze",
+      "3 Schutzbrillen (auch für Prüfer/in und Stationshelfer/in)",
+      "1 Staubschutzmaske",
+      "3 Gehörschütze (auch für Prüfer/in und Stationshelfer/in)",
+      "1 Steinzeugrohr",
+      "1 Paar Lederschutzhandschuhe (Stulpe lang)"
+    ]
+  },
+  {
+    "code": "6.3.1",
+    "title": "Ablängen einer Gewindestange mit der Metallbügelsäge",
+    "page": 37,
+    "material": [
+      "1 Metallbügelsäge",
+      "1 Sägeblatt",
+      "1 Gewindestange M12",
+      "1 Mutter",
+      "1 Flachstumpffeile mit Griff",
+      "1 Gliedermaßstab",
+      "1 Parallelschraubstock",
+      "Schutzbacken (Alu) für Parallelschraubstock"
+    ]
+  },
+  {
+    "code": "6.3.2",
+    "title": "Ablängen eines Rohrstückes mit der Metallbügelsäge",
+    "page": 38,
+    "material": [
+      "1 Metallbügelsäge, zerlegt",
+      "1 Sägeblatt",
+      "1 Metallrohr ca. 3/4“",
+      "1 Parallelschraubstock (oder Rohrschraubstock)",
+      "2 Schutzbacken"
+    ]
+  },
+  {
+    "code": "6.3.3",
+    "title": "Inbetriebnahme der Säbelsäge und Ablängen eines Rohrstückes",
+    "page": 39,
+    "material": [
+      "1 Rohr ca. 3/4“",
+      "Holz-/Metallsägeblätter",
+      "1 Säbelsäge",
+      "1 Schraubstock",
+      "3 Gehörschütze (auch für Prüfer/in und Stationshelfer/in)",
+      "3 Schutzbrillen (auch für Prüfer/in und Stationshelfer/in)"
+    ]
+  },
+  {
+    "code": "6.3.4",
+    "title": "In- und Außerbetriebnahme eines Trennschleifers (mit Elektromotor) sowie Durchtrennen eines Metallrohres",
+    "page": 40,
+    "material": [
+      "1 Trennschleifer (mit Elektromotor), komplett mit Zubehör, ohne eingesetzte Trennscheibe,",
+      "- Trennscheibe Stahl,",
+      "- Trennscheibe Stein",
+      "Löschmittel",
+      "1 Lederschürze",
+      "3 Schutzbrillen/Visier (auch für Prüfer/in und Stationshelfer/in)",
+      "Staubschutzmaske",
+      "3 Gehörschütze (auch für Prüfer/in und Stationshelfer/in )",
+      "1 Stromanschluss 230 Volt",
+      "1 Metallrohr 3/4“",
+      "1 Paar Lederschutzhandschuhe (Stulpe lang)",
+      "1 Parallelschraubstock (oder Rohrschraubstock)"
+    ]
+  },
+  {
+    "code": "6.3.5",
+    "title": "Gebrauch der Schutzausstattung beim Betrieb eines Trennschleifers",
+    "page": 41,
+    "material": [
+      "1 Schutzbrille",
+      "1 Staubschutzmaske",
+      "1 Lederschürze",
+      "1 Paar Lederschutzhandschuhe (Stulpe lang)",
+      "1 Gehörschutz"
+    ]
+  },
+  {
+    "code": "6.3.6",
+    "title": "Arbeitsschutzmaßnahmen bei Arbeiten mit dem Trennschleifer anwenden",
+    "page": 42,
+    "material": [
+      "Löschmittel",
+      "brennbare Gegenstände (z. B. Lappen, Textilien, Holz)",
+      "1 Schutzbrille",
+      "1 Staubschutzmaske",
+      "1 Lederschürze",
+      "1 Paar Lederschutzhandschuhe (Stulpe lang)",
+      "1 Kapselgehörschutz"
+    ]
+  },
+  {
+    "code": "7.1",
+    "title": "Einseitiges Anheben einer Last mit der Brechstange und Unterbauen der Last",
+    "page": 44,
+    "material": [
+      "1 Brechstange",
+      "Kanthölzer und Unterleghölzer zum Unterbauen",
+      "1 Gitterbox oder Palette mit Sandsäcken",
+      "2 Ziegelsteine"
+    ]
+  },
+  {
+    "code": "7.2",
+    "title": "Anheben einer Last mit Zahnstangenwinde/hydraulischem Heber und Unterbauen der Last",
+    "page": 45,
+    "material": [
+      "1 Zahnstangenwinde/hydraulischer Heber",
+      "Kanthölzer und Unterleghölzer zum Unterbauen",
+      "1 Betonplatte (ca. 1 x 1 x 0,15 m oder vergleichbares Material)"
+    ]
+  },
+  {
+    "code": "7.3",
+    "title": "Vorbereiten des Hebe-/Pressgeräts, hydraulisch",
+    "page": 46,
+    "material": [
+      "1 Hebe-/Pressgerät, hydraulisch",
+      "Unterleghölzer"
+    ]
+  },
+  {
+    "code": "7.4",
+    "title": "Anheben einer Last mit Hebe-/Pressgerät, hydraulisch, Erklären des Schnellstopps und Ablassen der Last",
+    "page": 47,
+    "material": [
+      "1 Hebe-/Pressgerät, hydraulisch",
+      "Unterleghölzer",
+      "Gitterbox oder Palette mit Sandsäcken"
+    ]
+  },
+  {
+    "code": "7.5",
+    "title": "Inbetriebnahme eines Zuggeräts und Ziehen einer Last im direkten Zug",
+    "page": 48,
+    "material": [
+      "1 Zuggerät komplett mit Hebelrohr",
+      "1 Seiltrommel mit Drahtzugseil (falls vorhanden, 20 m-Seil verwenden)",
+      "Bindedraht (Ø 1 mm)",
+      "Kombizange",
+      "1 GKW o. ä. als geeigneter Festpunkt",
+      "1 geeignete Last (z. B. Gitterbox mit Sandsäcken)",
+      "1 Anschlagmittel nach Bedarf"
+    ]
+  },
+  {
+    "code": "7.6",
+    "title": "Außerbetriebnahme eines Zuggeräts",
+    "page": 49,
+    "material": [
+      "1 Zuggerät komplett mit Hebelrohr",
+      "1 Seiltrommel mit Drahtzugseil",
+      "1 Brett o. ä. als Unterlage",
+      "Bindedraht (Ø 1 mm)",
+      "Kombizange",
+      "1 GKW o. ä. als geeigneter Festpunkt",
+      "1 geeignete Last (z. B. Gitterbox mit Sandsäcken)",
+      "1 Anschlagmittel nach Bedarf"
+    ]
+  },
+  {
+    "code": "7.7",
+    "title": "Einsatzbereitschaft des Hebekissensatzes mit zwei Hebekissen herstellen",
+    "page": 50,
+    "material": [
+      "1 Satz Hebekissen",
+      "1 Visier"
+    ]
+  },
+  {
+    "code": "7.8",
+    "title": "Einseitiges Anheben einer Last mit einem Hebekissen um min. 10 cm und Ablassen der Last",
+    "page": 51,
+    "material": [
+      "1 Satz Hebekissen",
+      "1 Last (Betonplatte ca. 1 x 1 x 0,15 m oder vergleichbar, kein Kfz!)",
+      "Stapelhölzer, Keile",
+      "3 Visier (Schutzausstattung gemäß Arbeits- und Gesundheitsschutz) → auch für Prüfer/in und",
+      "S",
+      "1 Gummimatte"
+    ]
+  },
+  {
+    "code": "8.1",
+    "title": "Füllen und Verlegen von Sandsäcken (zugebunden)",
+    "page": 53,
+    "material": [
+      "Sand für mindestens 2 Sandsäcke",
+      "1 Sandsack (leer) (40 cm x 60 cm)",
+      "9 Sandsäcke, (gefüllt) (40 cm x 60 cm)",
+      "1 Sandschaufel",
+      "Drillapparat und Rödeldraht"
+    ]
+  },
+  {
+    "code": "8.2",
+    "title": "Inbetriebnahme einer Tauchpumpe und Verwendung eines Strahlrohres",
+    "page": 54,
+    "material": [
+      "1 Tauchpumpe (400 l/min, 230 V)",
+      "1 Druckschlauch",
+      "2 Kupplungsschlüssel",
+      "1 Arbeitsleine, lang",
+      "1 Strahlrohr",
+      "1 Stromanschluss 230 V/400 V",
+      "1 Behälter (z. B. Regentonne), mit Wasser gefüllt"
+    ]
+  },
+  {
+    "code": "8.3",
+    "title": "Inbetriebnahme einer Tauchpumpe",
+    "page": 55,
+    "material": [
+      "1 Tauchpumpe (400 l/min, 230 V)",
+      "1 Druckschlauch",
+      "1 Arbeitsleine, lang",
+      "2 Kupplungsschlüssel",
+      "1 Behälter (z. B. Regentonne), mit Wasser gefüllt",
+      "1 Stromanschluss 230 V/400 V",
+      "1 Schlauchbrücke"
+    ]
+  },
+  {
+    "code": "8.4",
+    "title": "Verlegen von Druckschläuchen über einen Verkehrsweg",
+    "page": 56,
+    "material": [
+      "2 Druckschlauch",
+      "2 Schlauchbrücken",
+      "2 Verkehrsleitkegel",
+      "2 Warnwesten"
+    ]
+  },
+  {
+    "code": "8.5",
+    "title": "Anlegen und Erklären der THW-Rettungsweste",
+    "page": 57,
+    "material": [
+      "1 THW-Rettungsweste (falls nicht im OV vorhanden, ist diese durch die RSt zur Verfügung zu stellen)"
+    ]
+  },
+  {
+    "code": "9.1",
+    "title": "Absicherung einer Einsatzstelle im öffentlichen Verkehrsraum zur Eigensicherung",
+    "page": 59,
+    "material": [
+      "1 Warnweste",
+      "10 Verkehrsleitkegel",
+      "6 Warnblitzleuchten",
+      "2 Warnschilder, dreiseitig faltbar",
+      "1 Fahrzeug"
+    ]
+  },
+  {
+    "code": "9.2",
+    "title": "Absetzen einer Meldung an eine/n Vorgesetzte/n",
+    "page": 60,
+    "material": [
+      "3 Ansprechpartnertafeln",
+      "Datei Anlagen zu Aufgabe P 9.3_12.18",
+      "1 Foto Schadenstelle"
+    ]
+  },
+  {
+    "code": "10.1",
+    "title": "Transportsicherung auf einer Krankentrage für den Transport auf unebenem Gelände",
+    "page": 62,
+    "material": [
+      "1 Krankentrage",
+      "2 Arbeitsleinen, kurz (werden mit Doppelstich verbunden)",
+      "1 Decke (Wolldecke oder vergleichbare textile Gegenstände)"
+    ]
+  },
+  {
+    "code": "10.2",
+    "title": "Zuordnung von Löschmitteln",
+    "page": 63,
+    "material": [
+      "ausgedruckte, laminierte Übersicht über die zu löschenden Materialien und die Löschmittel"
+    ]
+  },
+  {
+    "code": "10.3",
+    "title": "Einsatzbereitschaft des hydraulischen Rettungssatzes herstellen",
+    "page": 64,
+    "material": [
+      "1 hydraulischer Rettungssatz",
+      "1 Satz Unterleghölzer",
+      "1 Helmvisier (KEIN Helm für Arbeiten mit der Motorsäge!)",
+      "1 Paar Lederschutzhandschuhe (Stulpe lang)"
+    ]
+  },
+  {
+    "code": "10.4",
+    "title": "Gebrauch der Schutzausstattung beim Betrieb des hydraulischen Rettungssatzes",
+    "page": 65,
+    "material": [
+      "1 Helmvisier (KEIN Helm für Arbeiten mit der Motorsäge!)",
+      "1 Paar Lederschutzhandschuhe (Stulpe lang)"
+    ]
+  },
+  {
+    "code": "10.5",
+    "title": "Ablängen eines Metallrohres mit der hydraulischen Schere",
+    "page": 66,
+    "material": [
+      "1 hydraulischer Rettungssatz",
+      "1 Metallrohr, ca. 3/4“ (kein Vollmaterial!!)",
+      "1 Helmvisier",
+      "1 Werkbank mit Schraubstock",
+      "1 Paar Lederschutzhandschuhe (Stulpe lang)"
+    ]
+  },
+  {
+    "code": "10.6",
+    "title": "Spreizen zweier Metallstäbe mit dem hydraulischen Spreizer",
+    "page": 67,
+    "material": [
+      "1 hydraulischer Rettungssatz",
+      "1 Baustahlmatte o. ä.",
+      "1 Helmvisier",
+      "1 Paar Lederschutzhandschuhe (Stulpe lang)"
+    ]
+  },
+  {
+    "code": "10.7",
+    "title": "Anlegen der persönlichen Schutzausstattung gegen Absturz (PSAgA)",
+    "page": 68,
+    "material": [
+      "1 Auffanggurt aus dem Satz PSAgA"
+    ]
+  }
+]

@@ -1,0 +1,56 @@
+3.1|Arbeitsleine
+3.2|Arbeitsleine
+3.3|Arbeitsleine;Arbeitsbock;Rundholz
+3.4|Arbeitsleine;Rundholz;Arbeitsbock
+3.5|Arbeitsleine;Rundholz;Arbeitsbock
+3.6|Arbeitsleine;Rundholz;Kantholz;Arbeitsbock;Bauklammer;Fäustel
+3.7|Arbeitsleine;Kantholz;Rundholz;Arbeitsbock
+3.8|Anschlagkette;Rundholz;Baumstamm;Bindedraht;Kombinationszange
+3.9|Anschlagkette;Schäkel;Bindedraht;Kombinationszange
+4.1|Steckleiterteil A;Steckleiterteil B;Z-Teil
+4.2|Steckleiterteil A;Steckleiterteil B;Z-Teil
+4.3|Steckleiterteil A;Steckleiterteil B;Z-Teil
+4.4|Steckleiterteil A;Steckleiterteil B;Z-Teil;Widerlager
+4.5|Fäustel;Kantholz;Bauklammer
+4.6|Steckleiterteil A;Steckleiterteil B;Z-Teil;Rundholz;Arbeitsleine;Querriegelhalter
+4.7|Steckleiterteil A;Steckleiterteil B;Z-Teil;Rundholz;Arbeitsleine;Arbeitsbock
+4.8|Steckleiterteil A;Steckleiterteil B;Z-Teil
+5.1|Stromerzeuger;Leitungsroller;Flutlichtleuchte;Gelenkstück;Dreibeinstativ;Abspannseil;Hammer;Fäustel;Flatterband;Steckerunterlage
+5.2|Stromerzeuger;Abgasschlauch;Verbraucher
+6.1.1|
+6.1.2|
+6.1.3|
+6.1.4|Kantholz;Arbeitsbock;Werkbank;Bügelsäge;Führungsholz;Schraubzwinge;Bauklammer
+6.1.5|Kantholz;Lochblechwinkel;Nagel;Kammnagel;Latthammer
+6.1.6|Kantholz;Gliedermaßstab;Zimmermannsbleistift;Bohrmaschine;Stangen-Schlangenbohrer;Holzbohrer;Gewindestange;Sechskantmutter;Unterlegscheibe;Latthammer;Schraubenschlüssel
+6.2.1|Bohr- und Aufbrechhammer;Steinbohrer;Flachmeißel;Spitzmeißel;Schutzbrille;Visier;Staubschutzmaske;Gehörschutz;Stromanschluss;Übungsblock
+6.2.2|Bohr- und Aufbrechhammer;Hartmetall-Wendelbohrer;Flachmeißel;Spitzmeißel;Schutzbrille;Visier;Staubschutzmaske;Gehörschutz;Stromanschluss;Übungsblock
+6.2.3|Trennschleifer (Benzin);Stahltrennscheibe;Steintrennscheibe;Löschmittel;Lederschürze;Schutzbrille;Staubschutzmaske;Gehörschutz;Steinzeugrohr;Lederhandschuhe
+6.3.1|Metallbügelsäge;Sägeblatt;Gewindestange;Sechskantmutter;Flachstumpffeile;Gliedermaßstab;Parallelschraubstock;Schutzbacken
+6.3.2|Metallbügelsäge;Sägeblatt;Metallrohr;Parallelschraubstock;Rohrschraubstock;Schutzbacken
+6.3.3|Metallrohr;Holzsägeblatt;Metallsägeblatt;Säbelsäge;Schraubstock;Gehörschutz;Schutzbrille
+6.3.4|Trennschleifer (Elektro);Schutzhaube;Stahltrennscheibe;Steintrennscheibe;Löschmittel;Lederschürze;Schutzbrille;Visier;Staubschutzmaske;Gehörschutz;Stromanschluss;Metallrohr;Lederhandschuhe;Parallelschraubstock;Rohrschraubstock
+6.3.5|Schutzbrille;Staubschutzmaske;Lederschürze;Lederhandschuhe;Gehörschutz
+6.3.6|Löschmittel;Brennbares Material;Schutzbrille;Staubschutzmaske;Lederschürze;Lederhandschuhe;Gehörschutz
+7.1|Brechstange;Kantholz;Unterlegholz;Gitterbox;Palette;Sandsack (gefüllt);Ziegelstein
+7.2|Zahnstangenwinde;Hydraulischer Heber;Kantholz;Unterlegholz;Betonplatte
+7.3|Hebe-/Pressgerät;Unterlegholz;Höchstdruckschlauch;Kupplung;Fußplatte;Kopfstück
+7.4|Hebe-/Pressgerät;Unterlegholz;Gitterbox;Palette;Sandsack (gefüllt);Keil
+7.5|Zuggerät;Hebelrohr;Seiltrommel;Drahtzugseil;Bindedraht;Kombinationszange;GKW;Gitterbox;Sandsack (gefüllt);Anschlagmittel
+7.6|Zuggerät;Hebelrohr;Seiltrommel;Drahtzugseil;Brett;Bindedraht;Kombinationszange;GKW;Gitterbox;Sandsack (gefüllt);Anschlagmittel
+7.7|Hebekissen;Visier;Druckluftflasche;Druckminderer;Steuerorgan;Druckluftschlauch
+7.8|Hebekissen;Betonplatte;Unterlegholz;Keil;Visier;Gummimatte
+8.1|Sand;Sandsack (leer);Sandsack (gefüllt);Sandschaufel;Drillapparat;Rödeldraht
+8.2|Tauchpumpe;Druckschlauch;Kupplungsschlüssel;Arbeitsleine;Strahlrohr;Stromanschluss;Regentonne;Wasser
+8.3|Tauchpumpe;Druckschlauch;Arbeitsleine;Kupplungsschlüssel;Regentonne;Wasser;Stromanschluss;Schlauchbrücke
+8.4|Druckschlauch;Schlauchbrücke;Verkehrsleitkegel;Warnweste
+8.5|THW-Rettungsweste;Auslöseleine;Aufblasvorrichtung
+9.1|Warnweste;Verkehrsleitkegel;Warnblitzleuchte;Warnschild;Fahrzeug
+9.2|Ansprechpartnertafel;Schadenfoto
+10.1|Krankentrage;Arbeitsleine;Decke;Übungspuppe
+10.2|Löschmitteltabelle;Kohlendioxidlöscher;Wasser;Löschsand;ABC-Löschpulver
+10.3|Hydraulischer Rettungssatz;Unterlegholz;Helmvisier;Lederhandschuhe;Höchstdruckschlauch;Umschaltventil
+10.4|Helmvisier;Lederhandschuhe
+10.5|Hydraulischer Rettungssatz;Metallrohr;Helmvisier;Werkbank;Schraubstock;Lederhandschuhe;Hydraulische Schere
+10.6|Hydraulischer Rettungssatz;Baustahlmatte;Helmvisier;Lederhandschuhe;Hydraulischer Spreizer
+10.7|Auffanggurt
