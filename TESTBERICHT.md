@@ -1,4 +1,4 @@
-# THW – GA Adventure · Testbericht v0.33
+# THW – GA Adventure · Testbericht v0.34
 
 Stand 11. Dezember 2026. Grundlage v0.6 und GA-Praxisaufgaben V3.3 (03/2020).
 
@@ -10,7 +10,7 @@ Stand 11. Dezember 2026. Grundlage v0.6 und GA-Praxisaufgaben V3.3 (03/2020).
 | P 3.1 Doppelstich | Zwei farbige Leinen und schematische Zwischenstände. Gleichgerichteter zweiter Halbknoten und zu kurze Enden abgelehnt. Die Simulation verlangt beide Qualitätsmerkmale; die PDF fordert neben dem korrekten Knoten mindestens eines davon. |
 | Helmfarben | Gelbe Helme für alle drei Figuren. Gelbe Helmpixel in 115 Frames auf 31 Sprite-Dateien geprüft. |
 | Nebenfiguren | Neue Pixel-Art-Sprites für Ausbilder und Stationshelferin. Das Signal ist eine kurze Bewegung der Figur. |
-| Zusätzliche Stationsentscheidungen | 29 Aufgaben haben je eine konkrete Entscheidung mit zwei Ausführungsvarianten. Der Test lehnt die falsche Variante ab und prüft nach der richtigen Wahl die Statusanzeige mit zugehörigem Ausrüstungssprite. Die restlichen 27 Aufgaben nutzen ihre bestehenden Interaktionen. |
+| Zusätzliche Stationsentscheidungen | 28 Aufgaben haben je eine konkrete Entscheidung mit zwei Ausführungsvarianten. Der Test lehnt die falsche Variante ab und prüft nach der richtigen Wahl die Statusanzeige mit zugehörigem Ausrüstungssprite. Die restlichen 28 Aufgaben nutzen ihre bestehenden Interaktionen. |
 | P 3.2 Arbeitsleine aufschießen | Schläge einzeln legen und Drall korrigieren. Querwicklungen werden sichtbar ergänzt, gestrafft und der Überhang wird geprüft. Drei aufgeschossene Schläge sind eine Spielvorgabe für das Modell. Die Kurzlänge des ersten freien Endes wird noch nicht separat bewertet. |
 | P 3.4 und P 3.5 | Drei Entscheidungen je Aufgabe mit sichtbarem Rundholz, schematischem Seilverlauf und Sicherungsschlag. Falsche Handgriffe an allen sechs Schritten getestet. Keine physikalische Seilsimulation. |
 | P 3.3 und P 3.6 | Sichtbare Wicklungen einzeln legen und den Bund abschließen. Für P 3.3 werden je drei Längs- und Querschläge, für P 3.6 sechs Achterschläge verlangt. Zu wenige Schläge und fehlender Abschluss wurden abgelehnt. Geometrie und Lastwirkung sind vereinfacht. |
@@ -25,6 +25,7 @@ Stand 11. Dezember 2026. Grundlage v0.6 und GA-Praxisaufgaben V3.3 (03/2020).
 | P 8.2 und P 8.3 | Pumpenaufbau mit sichtbarer Leine, Schlauch, Auslauf und Wasserstrahl. Alle elf Handgriffe mit falscher und korrigierter Ausführung geprüft. Elektrischer Anschluss, Strahlrohrstellung und Kupplungen sind vereinfacht. |
 | P 6.3.1 Gewindestange ablängen | Gewindeschutz, Anriss, Sägeschnitt, Entgraten und Probemutter werden dargestellt. Falsche Handgriffe an allen fünf Schritten abgelehnt. Schnittmaß und Sägezugzahl sind vereinfacht. |
 | P 6.3.2 Rohr ablängen | Sägeblatt ausrichten und spannen, Schutzbacken einsetzen, Rohr einspannen und Schnitt nahe der Backen mit drei Sägezügen ausführen. Falsche Reihenfolge geprüft. Schnittprüfung und Sägezugzahl sind vereinfacht. |
+| P 6.3.3 Säbelsäge | Schutz prüfen, Metallblatt verriegeln, erst danach Strom verbinden und das Rohr rechtwinklig sägen. Blatt, Kabel und Schnitt sichtbar. Zu frühes Anschließen und übersprungene Handgriffe getestet. Bedienung und Schutzprüfung sind vereinfacht. |
 | Point-and-Click-Verben | Gegenstand ansehen, Ausbilder ansprechen und Material mit dem Arbeitsbereich benutzen im Logiktest geprüft. Anschauen verändert den Fortschritt nicht. Dialoge sind kurze Stationshinweise. |
 | Leiteraufstieg P 4.8 | Nach der Einteilung des Stationshelfers erscheint die Fußpunktsicherung. Die Griffwahl wird an der Leiter markiert. Holmgriff abgelehnt, Sprossengriff akzeptiert. Aufstiegsbewegung bleibt vereinfacht. |
 | Steckleiter P 4.1 | Zwei sichtbare Leiterteile rücken beim Zusammenstecken zusammen. Die Zugprobe setzt die getrennte Kontrolle beider Federsperrbolzen voraus. Zweimaliges Prüfen desselben Bolzens reicht im Test nicht aus. Handschuhe und mechanische Belastung sind nicht modelliert. |

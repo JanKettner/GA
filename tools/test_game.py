@@ -57,6 +57,9 @@ def play_modern(page, entry):
             page.locator('[data-command="angle:apply"]').click()
             continue
         page.locator(f'[data-item="item:{entry["items"].index(item)}"]').click()
+        if entry['code']=='6.3.3':
+            for key in [['ppe'],['metal','lock','power'],['clamp'],['square','stroke','check']][number]:
+                page.locator(f'[data-command="pipe:{key}"]').click()
         if entry['code']=='6.3.2':
             for key in [['orient','tension'],['pads','clamp'],['near','stroke','stroke','stroke','check']][number]:
                 page.locator(f'[data-command="pipe:{key}"]').click()

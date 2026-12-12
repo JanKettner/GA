@@ -105,13 +105,22 @@ const GA = (() => {
         ['Schnittfläche feilen und entgraten','Grat stehen lassen'],
         ['Probemutter aufdrehen','Nur von außen ansehen']
     ];
-    const metalPipe = () => current().code === '6.3.2';
+    const poweredSaw = () => current().code === '6.3.3';
+    const metalPipe = () => current().code === '6.3.2' || poweredSaw();
     let pipeProgress = 0;
     const pipeActions = [
         [['orient','Zähne vom Griff weg ausrichten'],['tension','Blatt von Hand spannen']],
         [['pads','Schutzbacken einsetzen'],['clamp','Rohr einspannen']],
         [['near','Schnitt nahe der Spannbacken ansetzen'],['stroke','Ganzen Sägezug ausführen'],['check','Schnittfläche prüfen']]
     ];
+    const poweredActions = [
+        [['ppe','Handschuhe, Gehör- und Augenschutz prüfen']],
+        [['metal','Metallsägeblatt einsetzen'],['lock','Blatt verriegeln'],['power','Strom verbinden']],
+        [['clamp','Rohr einspannen']],
+        [['square','Säge rechtwinklig ansetzen'],['stroke','Rohr durchtrennen'],['check','Schnittfläche kontrollieren']]
+    ];
+    const poweredSequence = [['ppe'],['metal','lock','power'],['clamp'],['square','stroke','check']];
+    const sawSequence = () => poweredSaw() ? poweredSequence : pipeSequence;
     const pipeSequence = [['orient','tension'],['pads','clamp'],['near','stroke','stroke','stroke','check']];
     let dialogue = false;
     const knotPractice = () => current().code === '3.1';
@@ -377,12 +386,17 @@ const GA = (() => {
                 + paths;
         }
         if (metalPipe()) {
-            const clamped = step >= 2 || (step === 1 && pipeProgress >= 1);
-            const cut = step >= 3 ? 15 : step === 2 ? Math.min(15,Math.max(0,pipeProgress-1)*5) : 0;
+            const clamped = poweredSaw() ? step >= 3 || (step === 2 && pipeProgress >= 1)
+                : step >= 2 || (step === 1 && pipeProgress >= 1);
+            const cut = poweredSaw() ? (step >= 4 || (step === 3 && pipeProgress >= 2) ? 15 : 0)
+                : step >= 3 ? 15 : step === 2 ? Math.min(15,Math.max(0,pipeProgress-1)*5) : 0;
             scene += '<rect x="260" y="95" width="145" height="82" fill="#16293a" stroke="#ad9374"/>'
                 + '<path d="M276 140h108" stroke="#9eb8c9" stroke-width="14"/>'
                 + (clamped ? '<path d="M309 128v24m12-24v24" stroke="#be8557" stroke-width="5"/>' : '')
-                + (step || pipeProgress ? '<path d="M288 122q32-32 64 0h-64" fill="none" stroke="#d6ddcd" stroke-width="2"/>' : '')
+                + (poweredSaw() ? `<rect x="292" y="108" width="32" height="12" rx="3" fill="#438099"/>
+                    ${step>=2 || (step===1 && pipeProgress>=1) ? '<path d="M324 115h20" stroke="#d6ddcd" stroke-width="3"/>' : ''}
+                    ${step>=2 || (step===1 && pipeProgress>=3) ? '<path d="M292 118q-14 3-10 15" fill="none" stroke="#d6ab66" stroke-width="2"/>' : ''}`
+                    : step || pipeProgress ? '<path d="M288 122q32-32 64 0h-64" fill="none" stroke="#d6ddcd" stroke-width="2"/>' : '')
                 + (cut ? `<path d="M329 133v${cut}" stroke="#16293a" stroke-width="3"/>` : '');
         }
         if (metalRod()) {
@@ -866,7 +880,7 @@ const GA = (() => {
         }
         if (metalPipe() && next() && !finished) {
             commands = `<section><h2>${escape(next()[1])}</h2><div class="action-grid">
-                ${pipeActions[step].map(([id,label]) => `<button data-command="pipe:${id}">${label}</button>`).join('')}
+                ${(poweredSaw() ? poweredActions : pipeActions)[step].map(([id,label]) => `<button data-command="pipe:${id}">${label}</button>`).join('')}
                 <button data-command="step:${step}">Bestätigen</button></div></section>`;
         }
         $('controls').hidden = false;
@@ -1014,7 +1028,7 @@ const GA = (() => {
         if (id.startsWith('pipe:')) {
             if (room !== 'Station' || finished || !metalPipe() || !next() || stationVerb !== 'use') return true;
             if (chosen !== next()[0]) { say('Wähle zuerst das passende Werkzeug.'); return true; }
-            if (id.slice(5) === pipeSequence[step][pipeProgress]) {
+            if (id.slice(5) === sawSequence()[step][pipeProgress]) {
                 pipeProgress++;
                 renderPractice();
             } else if (!exam()) say('Der Handgriff passt noch nicht zum Zustand des Werkstücks.');
@@ -1258,7 +1272,7 @@ const GA = (() => {
             if (!chosen) say('Wähle zuerst einen Gegenstand.');
             else if (index !== step || chosen !== next()[0]) respond(false);
             else if (metalPipe()) {
-                const complete = pipeProgress === pipeSequence[step].length;
+                const complete = pipeProgress === sawSequence()[step].length;
                 if (complete) pipeProgress = 0;
                 respond(complete);
                 if (!complete && !exam()) say('Führe die Handgriffe in der passenden Reihenfolge aus.');

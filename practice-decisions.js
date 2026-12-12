@@ -10,7 +10,6 @@ window.practiceDecisions = {
     '4.4':[0,'Fußende am Widerlager positionieren','Kopfende am Widerlager positionieren','Fußende positioniert'],
     '6.1.5':[0,'Kammnägel bereitstellen','Glatte Nägel auswählen','Kammnägel bereit'],
     '6.2.3':[1,'Scheibe für Steinzeug wählen','Scheibe für Metall wählen','Steintrennscheibe gewählt'],
-    '6.3.3':[1,'Metallsägeblatt einsetzen','Holzsägeblatt einsetzen','Metallsägeblatt eingesetzt'],
     '6.3.4':[4,'Stillstand abwarten','Mit drehender Scheibe ablegen','Scheibe steht'],
     '6.3.5':[5,'Jacke bis oben schließen','Jacke offen lassen','Jacke geschlossen'],
     '6.3.6':[1,'Brennbares Material entfernen','Material im Arbeitsbereich belassen','Arbeitsbereich geräumt'],
