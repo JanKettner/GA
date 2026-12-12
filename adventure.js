@@ -105,6 +105,14 @@ const GA = (() => {
         ['Schnittfläche feilen und entgraten','Grat stehen lassen'],
         ['Probemutter aufdrehen','Nur von außen ansehen']
     ];
+    const metalPipe = () => current().code === '6.3.2';
+    let pipeProgress = 0;
+    const pipeActions = [
+        [['orient','Zähne vom Griff weg ausrichten'],['tension','Blatt von Hand spannen']],
+        [['pads','Schutzbacken einsetzen'],['clamp','Rohr einspannen']],
+        [['near','Schnitt nahe der Spannbacken ansetzen'],['stroke','Ganzen Sägezug ausführen'],['check','Schnittfläche prüfen']]
+    ];
+    const pipeSequence = [['orient','tension'],['pads','clamp'],['near','stroke','stroke','stroke','check']];
     let dialogue = false;
     const knotPractice = () => current().code === '3.1';
     let knotChoice = '';
@@ -244,6 +252,7 @@ const GA = (() => {
         sawStrokes = 0;
         jointPlates.clear();
         metalWork = 0;
+        pipeProgress = 0;
         pumpPrepared = false;
         hammerPpe = hammerBit = hammerPlaced = hammerResult = false;
         hammerSetting = '';
@@ -366,6 +375,15 @@ const GA = (() => {
             scene += '<rect x="260" y="94" width="134" height="76" rx="3" fill="#16293a" stroke="#ad9374"/>'
                 + (step ? '<path d="M288 128H371" stroke="#a06c40" stroke-width="20" stroke-linecap="round"/>' : '')
                 + paths;
+        }
+        if (metalPipe()) {
+            const clamped = step >= 2 || (step === 1 && pipeProgress >= 1);
+            const cut = step >= 3 ? 15 : step === 2 ? Math.min(15,Math.max(0,pipeProgress-1)*5) : 0;
+            scene += '<rect x="260" y="95" width="145" height="82" fill="#16293a" stroke="#ad9374"/>'
+                + '<path d="M276 140h108" stroke="#9eb8c9" stroke-width="14"/>'
+                + (clamped ? '<path d="M309 128v24m12-24v24" stroke="#be8557" stroke-width="5"/>' : '')
+                + (step || pipeProgress ? '<path d="M288 122q32-32 64 0h-64" fill="none" stroke="#d6ddcd" stroke-width="2"/>' : '')
+                + (cut ? `<path d="M329 133v${cut}" stroke="#16293a" stroke-width="3"/>` : '');
         }
         if (metalRod()) {
             const cut = step >= 3 ? 12 : step === 2 ? metalWork*4 : 0;
@@ -846,6 +864,11 @@ const GA = (() => {
                 <button data-command="metal-rod:wrong">${alternative}</button>
                 <button data-command="step:${step}">Bestätigen</button></div></section>`;
         }
+        if (metalPipe() && next() && !finished) {
+            commands = `<section><h2>${escape(next()[1])}</h2><div class="action-grid">
+                ${pipeActions[step].map(([id,label]) => `<button data-command="pipe:${id}">${label}</button>`).join('')}
+                <button data-command="step:${step}">Bestätigen</button></div></section>`;
+        }
         $('controls').hidden = false;
         $('controls').innerHTML = `<section><h2>${entry.mode === 'name' ? 'Bezeichnungen' : 'Material'}</h2><div class="supply-grid">${itemButtons(entry)}</div></section>${dialogue ? `<section><h2>Gespräch am Knotenbrett</h2><div class="action-grid">
             <button data-command="dialogue:board">Wofür ist das Brett?</button>
@@ -986,6 +1009,15 @@ const GA = (() => {
         }
         if (id === 'practice-hof') {
             enter('Hof');
+            return true;
+        }
+        if (id.startsWith('pipe:')) {
+            if (room !== 'Station' || finished || !metalPipe() || !next() || stationVerb !== 'use') return true;
+            if (chosen !== next()[0]) { say('Wähle zuerst das passende Werkzeug.'); return true; }
+            if (id.slice(5) === pipeSequence[step][pipeProgress]) {
+                pipeProgress++;
+                renderPractice();
+            } else if (!exam()) say('Der Handgriff passt noch nicht zum Zustand des Werkstücks.');
             return true;
         }
         if (id.startsWith('metal-rod:')) {
@@ -1225,6 +1257,12 @@ const GA = (() => {
             if (needsAngle()) return true;
             if (!chosen) say('Wähle zuerst einen Gegenstand.');
             else if (index !== step || chosen !== next()[0]) respond(false);
+            else if (metalPipe()) {
+                const complete = pipeProgress === pipeSequence[step].length;
+                if (complete) pipeProgress = 0;
+                respond(complete);
+                if (!complete && !exam()) say('Führe die Handgriffe in der passenden Reihenfolge aus.');
+            }
             else if (metalRod()) {
                 const complete = metalWork === (step === 2 ? 3 : 1);
                 if (complete) metalWork = 0;
