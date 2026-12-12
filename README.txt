@@ -1,4 +1,4 @@
-THW – GA Adventure · Version 0.34
+THW – GA Adventure · Version 0.35
 
 Spiel starten
 Das gesamte ZIP entpacken und index.html öffnen. Das Spiel benötigt keine

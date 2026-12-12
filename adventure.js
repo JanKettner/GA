@@ -106,7 +106,8 @@ const GA = (() => {
         ['Probemutter aufdrehen','Nur von außen ansehen']
     ];
     const poweredSaw = () => current().code === '6.3.3';
-    const metalPipe = () => current().code === '6.3.2' || poweredSaw();
+    const grinder = () => current().code === '6.3.4';
+    const metalPipe = () => current().code === '6.3.2' || poweredSaw() || grinder();
     let pipeProgress = 0;
     const pipeActions = [
         [['orient','Zähne vom Griff weg ausrichten'],['tension','Blatt von Hand spannen']],
@@ -120,7 +121,15 @@ const GA = (() => {
         [['square','Säge rechtwinklig ansetzen'],['stroke','Rohr durchtrennen'],['check','Schnittfläche kontrollieren']]
     ];
     const poweredSequence = [['ppe'],['metal','lock','power'],['clamp'],['square','stroke','check']];
-    const sawSequence = () => poweredSaw() ? poweredSequence : pipeSequence;
+    const grinderActions = [
+        [['ppe','Schutzausstattung kontrollieren']],
+        [['flange','Flansch einsetzen'],['disc','Metallscheibe zentrieren und festziehen'],['guard','Schutzhaube ausrichten']],
+        [['power','Anschluss herstellen']],
+        [['stance','Seitliche Arbeitsposition einnehmen'],['speed','Drehzahl abwarten'],['cut','Rohr durchtrennen']],
+        [['off','Gerät ausschalten'],['stop','Scheibenstillstand abwarten'],['rest','Gerät ablegen']]
+    ];
+    const grinderSequence = [['ppe'],['flange','disc','guard'],['power'],['stance','speed','cut'],['off','stop','rest']];
+    const sawSequence = () => grinder() ? grinderSequence : poweredSaw() ? poweredSequence : pipeSequence;
     const pipeSequence = [['orient','tension'],['pads','clamp'],['near','stroke','stroke','stroke','check']];
     let dialogue = false;
     const knotPractice = () => current().code === '3.1';
@@ -385,7 +394,21 @@ const GA = (() => {
                 + (step ? '<path d="M288 128H371" stroke="#a06c40" stroke-width="20" stroke-linecap="round"/>' : '')
                 + paths;
         }
-        if (metalPipe()) {
+        if (grinder()) {
+            const mounted = step>=2 || (step===1 && pipeProgress>=2);
+            const guarded = step>=2 || (step===1 && pipeProgress>=3);
+            const running = (step===3 && pipeProgress>=2) || (step===4 && pipeProgress<2);
+            const cut = step>=4 || (step===3 && pipeProgress>=3);
+            scene += '<rect x="260" y="95" width="145" height="82" fill="#16293a" stroke="#ad9374"/>'
+                + '<path d="M276 148h108" stroke="#9eb8c9" stroke-width="12"/>'
+                + '<rect x="290" y="116" width="40" height="13" rx="3" fill="#438099"/>'
+                + (mounted ? '<circle cx="335" cy="128" r="13" fill="#819ca8"/>' : '')
+                + (guarded ? '<path d="M322 128a13 13 0 0 1 26 0" fill="none" stroke="#d6ddcd" stroke-width="4"/>' : '')
+                + (step>=3 || (step===2 && pipeProgress) ? '<path d="M290 123q-12-2-14 14" fill="none" stroke="#d6ab66" stroke-width="2"/>' : '')
+                + (running ? '<path d="M348 133l9 4m-9-1 6 6" stroke="#f4cc81" stroke-width="2"/>' : '')
+                + (cut ? '<path d="M335 142v12" stroke="#16293a" stroke-width="4"/>' : '');
+        }
+        if (metalPipe() && !grinder()) {
             const clamped = poweredSaw() ? step >= 3 || (step === 2 && pipeProgress >= 1)
                 : step >= 2 || (step === 1 && pipeProgress >= 1);
             const cut = poweredSaw() ? (step >= 4 || (step === 3 && pipeProgress >= 2) ? 15 : 0)
@@ -880,7 +903,7 @@ const GA = (() => {
         }
         if (metalPipe() && next() && !finished) {
             commands = `<section><h2>${escape(next()[1])}</h2><div class="action-grid">
-                ${(poweredSaw() ? poweredActions : pipeActions)[step].map(([id,label]) => `<button data-command="pipe:${id}">${label}</button>`).join('')}
+                ${(grinder() ? grinderActions : poweredSaw() ? poweredActions : pipeActions)[step].map(([id,label]) => `<button data-command="pipe:${id}">${label}</button>`).join('')}
                 <button data-command="step:${step}">Bestätigen</button></div></section>`;
         }
         $('controls').hidden = false;

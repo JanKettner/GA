@@ -135,6 +135,16 @@ for (const entry of context.GA_DATA.tasks) {
             assert.match(get('message').textContent,/Pumpenaufbau/);
             click('pump:'+actions[index]);
         }
+        if (entry.code==='6.3.4') {
+            const actions = [['ppe'],['flange','disc','guard'],['power'],['stance','speed','cut'],['off','stop','rest']][index];
+            if (index===3 || index===4) {
+                click('pipe:'+actions.at(-1));
+                assert.match(get('message').textContent,/passt noch nicht/);
+            }
+            click('step:'+index);
+            assert.match(get('message').textContent,/Reihenfolge/);
+            for (const action of actions) click('pipe:'+action);
+        }
         if (entry.code==='6.3.3') {
             const actions = [['ppe'],['metal','lock','power'],['clamp'],['square','stroke','check']][index];
             if (index===1) {
